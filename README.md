@@ -1,6 +1,6 @@
 # homebrew-kbars
 
-Homebrew tap for [kBars](https://kbars.commonsware.com), the CLI for a template rendering engine.
+Homebrew tap for [kBars](https://kbars.commonsware.com), a template engine implementing the Bars specification.
 
 ## Installation
 
