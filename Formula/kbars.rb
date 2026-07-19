@@ -11,7 +11,7 @@ class Kbars < Formula
     libexec.install "kbars-all.jar"
     (bin/"kbars").write <<~EOS
       #!/bin/bash
-      export JAVA_HOME="#{Formula["openjdk"].opt_prefix}"
+      export JAVA_HOME="#{formula_opt_prefix("openjdk")}"
       exec "${JAVA_HOME}/bin/java" -jar "#{libexec}/kbars-all.jar" "$@"
     EOS
   end
