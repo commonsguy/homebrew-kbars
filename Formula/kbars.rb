@@ -1,8 +1,8 @@
 class Kbars < Formula
   desc "Template engine implementing the Bars specification"
   homepage "https://kbars.commonsware.com"
-  url "https://kbars.commonsware.com/binaries/0.1.0/kbars-all.jar"
-  sha256 "72c68f34a837b69d270f3cebe0f15ccba332cec4039d5bbfd3db8725fe1358da"
+  url "https://kbars.commonsware.com/binaries/0.2.0/kbars-all.jar"
+  sha256 "298feaa73a3eb7bd0eae7735d1e3fa5986dc7a6ffbe4bf4e9adbe56c74c9fc30"
   license "Apache-2.0"
 
   depends_on "openjdk"
